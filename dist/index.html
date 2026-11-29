@@ -35,7 +35,7 @@ h2 { margin: 0; font-size: 15px; font-weight: 700; }
 .opt[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--bg); }
 .opt[aria-pressed="true"] small { color: var(--bg); opacity: .8; }
 .opt.pt[aria-pressed="true"] { border-color: var(--pt); background: var(--pt-soft); color: var(--pt-ink); }
-.opt.pt[aria-pressed="true"] small { color: var(--pt-ink); }
+.opt.pt[aria-pressed="true"] small { color: var(--pt-ink); opacity: 1; } /* 흐림 빼서 대비 4.5:1(2026-11-29) */
 .opt:disabled { opacity: .4; cursor: default; }
 input[type=date] { min-height: 52px; border: 1.5px solid var(--line); background: var(--card); color: var(--ink); border-radius: 14px; font: inherit; font-size: 16px; padding: 0 14px; width: 100%; }
 .sum { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 16px; background: var(--fill); border-radius: 14px; font-size: 13px; color: var(--sub); }
@@ -46,7 +46,7 @@ input[type=date] { min-height: 52px; border: 1.5px solid var(--line); background
 .quick b { display: block; font-size: 16px; font-weight: 800; }
 .quick small { display: block; font-size: 12.5px; font-weight: 500; opacity: .85; margin-top: 2px; }
 .quick i { font-style: normal; font-size: 22px; line-height: 1; }
-.or { display: flex; align-items: center; gap: 10px; color: var(--dim); font-size: 12px; }
+.or { display: flex; align-items: center; gap: 10px; color: var(--sub); font-size: 12px; } /* 대비 4.5:1(접근성 2026-11-29, 예전 --dim) */
 .or::before, .or::after { content: ''; flex: 1; height: 1px; background: var(--line); }
 .ghost { min-height: 48px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; width: 100%; }
 .linkb { border: 0; background: none; color: var(--sub); font: inherit; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; min-height: 44px; }
